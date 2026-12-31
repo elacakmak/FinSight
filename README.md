@@ -108,8 +108,8 @@ The prediction endpoint accepts a JSON object containing 61 numerical features.
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd finsight
+git clone https://github.com/elacakmak/FinSight.git
+cd FinSight
 ```
 
 ### 2. Configure PostgreSQL
