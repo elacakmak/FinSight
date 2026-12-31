@@ -51,5 +51,8 @@ logs/
 
 # IDE and build files
 target/
+
 # Dataset files
-data/
+data/*
+!data/credit_processed.csv
+!data/german.data
